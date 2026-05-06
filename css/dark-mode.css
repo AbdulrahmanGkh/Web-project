@@ -1,0 +1,137 @@
+/* ===== Dark Mode Overrides ===== */
+body.dark-mode {
+    background-color: var(--color-dark-bg);
+    color: var(--color-dark-text);
+}
+
+/* Header */
+body.dark-mode .header {
+    background: rgba(15, 26, 20, 0.95);
+    border-bottom-color: var(--color-accent-dark);
+}
+
+body.dark-mode .logo-text {
+    color: var(--color-accent);
+}
+
+body.dark-mode .nav-link {
+    color: var(--color-dark-text-secondary);
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.active {
+    color: var(--color-accent);
+}
+
+body.dark-mode .dark-mode-toggle {
+    border-color: var(--color-dark-border);
+    color: var(--color-accent);
+}
+
+body.dark-mode .mobile-menu-btn span {
+    background: var(--color-dark-text);
+}
+
+body.dark-mode .nav-list {
+    background: var(--color-dark-surface);
+}
+
+/* Cards */
+body.dark-mode .card {
+    background: var(--color-dark-card);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode .card-title {
+    color: var(--color-accent);
+}
+
+body.dark-mode .card-text {
+    color: var(--color-dark-text-secondary);
+}
+
+body.dark-mode .card-footer {
+    border-top-color: var(--color-dark-border);
+}
+
+/* Image Placeholders */
+body.dark-mode .card-image,
+body.dark-mode .image-placeholder {
+    background: linear-gradient(135deg, var(--color-dark-surface) 0%, var(--color-dark-card) 100%);
+}
+
+/* Sections */
+body.dark-mode .section-title {
+    color: var(--color-accent);
+}
+
+body.dark-mode .section-subtitle {
+    color: var(--color-dark-text-secondary);
+}
+
+/* Buttons */
+body.dark-mode .btn-outline {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+body.dark-mode .btn-outline:hover {
+    background: var(--color-accent);
+    color: var(--color-primary-dark);
+}
+
+/* Filter */
+body.dark-mode .filter-btn {
+    border-color: var(--color-dark-border);
+    color: var(--color-dark-text-secondary);
+}
+
+body.dark-mode .filter-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+}
+
+body.dark-mode .filter-btn.active {
+    background: var(--color-accent);
+    border-color: var(--color-accent);
+    color: var(--color-primary-dark);
+}
+
+/* Badges */
+body.dark-mode .badge-primary {
+    background: rgba(200, 169, 81, 0.15);
+    color: var(--color-accent);
+}
+
+body.dark-mode .badge-accent {
+    background: rgba(200, 169, 81, 0.1);
+    color: var(--color-accent-light);
+}
+
+/* Breadcrumb */
+body.dark-mode .breadcrumb {
+    color: var(--color-dark-text-secondary);
+}
+
+body.dark-mode .breadcrumb a {
+    color: var(--color-accent);
+}
+
+/* Footer */
+body.dark-mode .footer {
+    background: #060d09;
+}
+
+/* Scrollbar */
+body.dark-mode::-webkit-scrollbar {
+    width: 8px;
+}
+
+body.dark-mode::-webkit-scrollbar-track {
+    background: var(--color-dark-bg);
+}
+
+body.dark-mode::-webkit-scrollbar-thumb {
+    background: var(--color-dark-border);
+    border-radius: 4px;
+}
